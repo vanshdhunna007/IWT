@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, sans-serif; font-size: 1rem; }
+    header { background: #1e3a8a; color: #fff; padding: 2vh 4vw; font-size: 1.5rem; }
+    .container { width: 100%; padding: 1rem; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 1rem; }
+    .story { background: #f8fafc; padding: 1rem; border-radius: .5rem; }
+    .story img { width: 100%; height: auto; }
+    .hero { height: 40vh; background: #dbeafe; display: flex; align-items: center; justify-content: center; }
+
+    /* Tablets */
+    @media (min-width: 600px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      body { font-size: 1.05rem; }
+    }
+    /* Desktops */
+    @media (min-width: 992px) {
+      .grid { grid-template-columns: repeat(3, 1fr); }
+      .container { max-width: 1100px; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>Campus News</header>
+  <div class="hero"><h2>Top Story: Tech Fest 2026 Announced</h2></div>
+  <div class="container">
+    <div class="grid">
+      <article class="story"><h3>Hackathon Winners</h3><p>Students built an app in 24 hours.</p></article>
+      <article class="story"><h3>New Labs Open</h3><p>Two new computer labs are ready.</p></article>
+      <article class="story"><h3>Sports Week</h3><p>Inter-department tournaments begin Monday.</p></article>
+    </div>
+  </div>
+</body>
+</html>
