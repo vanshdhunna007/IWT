@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mini project: a responsive college department website by Nimish Jamwal.">
+  <title>CSE Department - Mini Project</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><text y='9' font-size='9'>🎓</text></svg>">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">CSE Dept</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero text-center text-white">
+    <div class="container py-5">
+      <h1 class="display-5 fw-bold">Department of Computer Science &amp; Engineering</h1>
+      <p class="lead">Built by Nimish Jamwal as a mini project</p>
+      <a href="#courses" class="btn btn-light btn-lg">Explore Courses</a>
+    </div>
+  </header>
+
+  <main class="container my-5">
+    <section id="about" class="mb-5">
+      <h2>About</h2>
+      <p>This responsive website uses HTML5 semantic elements, CSS3 styling and Bootstrap components.</p>
+    </section>
+    <section id="courses" class="mb-5">
+      <h2>Courses</h2>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4"><div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Internet and Web Technology</h5><p class="card-text">HTML, CSS, Bootstrap and deployment.</p></div></div></div>
+        <div class="col-md-6 col-lg-4"><div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Programming in C</h5><p class="card-text">Fundamentals of programming.</p></div></div></div>
+        <div class="col-md-6 col-lg-4"><div class="card h-100 shadow-sm"><div class="card-body">
+          <h5 class="card-title">Data Structures</h5><p class="card-text">Arrays, lists, trees and graphs.</p></div></div></div>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <form class="col-lg-6" onsubmit="event.preventDefault(); document.getElementById('ok').hidden=false; this.reset();">
+        <div class="mb-3"><label class="form-label" for="n">Name</label><input class="form-control" id="n" required></div>
+        <div class="mb-3"><label class="form-label" for="em">Email</label><input class="form-control" type="email" id="em" required></div>
+        <button class="btn btn-primary" type="submit">Send</button>
+        <p id="ok" class="text-success mt-3" hidden>Thanks! Your message was sent.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="bg-dark text-white text-center py-3">&copy; 2026 Nimish Jamwal</footer>
+</body>
+</html>
