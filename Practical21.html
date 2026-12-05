@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive College Event</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial, sans-serif; margin: 0; background: #f8fafc; }
+    header, footer { background: #153b5b; color: #fff; padding: 16px 24px; }
+    header h1 { margin: 0; }
+    main { padding: 16px; max-width: 1000px; margin: auto; }
+    .gallery { display: flex; flex-wrap: wrap; gap: 12px; }
+    .gallery figure { width: calc(33.333% - 8px); margin: 0; background: #fff; border-radius: 8px;
+                      overflow: hidden; box-shadow: 0 2px 8px rgba(0, 0, 0, .12); }
+    .gallery img { width: 100%; height: auto; display: block; transition: transform .3s; }
+    .gallery figure:hover img { transform: scale(1.05); }
+    figcaption { padding: 8px 12px; font-size: .9rem; }
+    @media (max-width: 700px) { .gallery figure { width: calc(50% - 6px); } }
+    @media (max-width: 450px) { .gallery figure { width: 100%; } }
+  </style>
+</head>
+<body>
+  <header><h1>College Event</h1></header>
+  <main>
+    <h2>Event Gallery</h2>
+    <div class="gallery">
+      <figure><img src="event1.jpg" alt="Students at an event" loading="lazy">
+        <figcaption>Students at an event</figcaption></figure>
+      <figure><img src="event2.jpg" alt="College stage" loading="lazy">
+        <figcaption>College stage</figcaption></figure>
+      <figure><img src="event3.jpg" alt="Audience at the event" loading="lazy">
+        <figcaption>Audience at the event</figcaption></figure>
+    </div>
+    <p>Images are responsive and keep their natural proportions.</p>
+  </main>
+  <footer>College Events</footer>
+</body>
+</html>
