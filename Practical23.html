@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Maintenance Demo</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 800px; margin: 24px auto; padding: 0 16px;
+           color: #1e293b; }
+    header { border-bottom: 3px solid #2563eb; margin-bottom: 16px; }
+    a:focus, button:focus { outline: 3px solid orange; }
+    img { max-width: 100%; height: auto; }
+    .checks { list-style: none; padding: 0; }
+    .checks li { padding: 8px 12px; margin: 6px 0; background: #f1f5f9; border-radius: 6px; }
+    .checks li.done { background: #dcfce7; }
+    .checks li.done::before { content: "✔ "; color: #15803d; }
+    #status { color: #15803d; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <header><h1>College Website</h1></header>
+  <main>
+    <h2>Latest Update</h2>
+    <p>The website content has been reviewed and updated.</p>
+    <ul class="checks" id="list">
+      <li class="done">Links and image paths checked</li>
+      <li class="done">HTML and CSS validated</li>
+      <li class="done">Keyboard and mobile view tested</li>
+    </ul>
+    <p><a href="https://www.chitkara.edu.in/">Check University Link</a></p>
+    <p id="status" role="status">Maintenance check completed.</p>
+  </main>
+</body>
+</html>
