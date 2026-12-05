@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>College Site (fixed)</title>
+  <style>
+    .menu { background: #1e3a8a; padding: 10px; }
+    .menu a { color: #fff; margin-right: 10px; }
+    .content { width: 60%; float: left; }
+    .side { width: 35%; float: right; color: #333; }   /* FIXED: 'color' */
+    footer { clear: both; }
+  </style>
+</head>
+<body>
+  <div class="menu">
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>                      <!-- FIXED: link matches id -->
+  </div>
+  <div class="content" id="about">
+    <h1>Welcome Nimish</h1>
+    <img src="banner.jpg" alt="College banner">        <!-- FIXED: alt text added -->
+    <p>Welcome to the college website.</p>             <!-- FIXED: paragraph closed -->
+    <p>Admissions are open.</p>
+  </div>
+  <div class="side">
+    <h3>Notices</h3>
+    <ul><li>Exam form deadline</li></ul>
+  </div>
+  <footer id="contact"><p>Contact: office@college.edu</p></footer>
+</body>
+</html>
