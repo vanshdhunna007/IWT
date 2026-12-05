@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Profile - Selectors</title>
+  <style>
+    /* Element selector (specificity 0,0,1) */
+    body { font-family: Arial, sans-serif; color: #111; }          /* inherited by children */
+    /* Class selector (0,1,0) */
+    .card { border: 1px solid #ccc; padding: 16px; max-width: 400px; margin: 16px auto; }
+    /* ID selector (1,0,0) */
+    #student-name { color: #1e3a8a; }
+    /* Attribute selector */
+    input[type="text"] { border: 1px solid #2563eb; }
+    /* Combined selector: element + class (0,1,1) */
+    p.note { font-style: italic; color: #6b7280; }
+    /* Descendant selector */
+    .card h2 { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <div class="card" id="profile">
+    <h2 id="student-name">Nimish Jamwal</h2>
+    <p>Branch: B.E. CSE</p>
+    <p class="note">Note: this paragraph uses a combined selector.</p>
+    <input type="text" value="Student ID: CSE-001">
+  </div>
+  <!--
+    Specificity: ID (#student-name) beats class (.card h2) beats element (h2).
+    Inheritance: <p> inherits color #111 from body unless overridden.
+  -->
+</body>
+</html>
