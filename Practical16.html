@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    /* Pseudo-classes */
+    a:hover { color: #dc2626; }
+    input:focus { outline: 3px solid #2563eb; }
+    li:nth-child(odd) { background: #eff6ff; }
+    li:first-child { font-weight: bold; }
+    .btn:active { transform: scale(.96); }
+    .btn { padding: 8px 14px; background: #2563eb; color: #fff; border: none; border-radius: 6px; }
+
+    /* Pseudo-elements: content added with CSS only */
+    .note::before { content: "Note: "; font-weight: bold; color: #b45309; }
+    .note::after  { content: " (end)"; color: #6b7280; }
+    .quote { position: relative; padding-left: 24px; }
+    .quote::before { content: "\201C"; position: absolute; left: 0; font-size: 2rem; color: #2563eb; }
+    .quote::after  { content: "\201D"; font-size: 2rem; color: #2563eb; }
+  </style>
+</head>
+<body>
+  <h1>Pseudo-classes and Pseudo-elements</h1>
+  <p><a href="#">Hover over this link</a></p>
+  <input type="text" placeholder="Click to focus">
+  <ul>
+    <li>Item one</li><li>Item two</li><li>Item three</li>
+  </ul>
+  <p class="note">Decorative text inserted using ::before and ::after.</p>
+  <p class="quote">Pseudo-elements add content without changing the HTML.</p>
+  <button class="btn">Press me</button>
+</body>
+</html>
