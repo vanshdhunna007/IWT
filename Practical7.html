@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration with Validation</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 520px; margin: 20px auto; }
+    label { display: block; margin-top: 10px; }
+    input, select { width: 100%; padding: 6px; box-sizing: border-box; }
+    input:invalid:not(:placeholder-shown) { border: 2px solid #dc2626; }
+    input:valid { border: 2px solid #16a34a; }
+    button { margin-top: 16px; padding: 8px 18px; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration (Validated)</h1>
+  <form action="/register" method="post">
+    <label for="name">Full name * (2-30 letters)</label>
+    <input type="text" id="name" name="name" required minlength="2" maxlength="30" pattern="[A-Za-z ]{2,30}">
+
+    <label for="roll">Roll number * (format: 2 letters + 4 digits)</label>
+    <input type="text" id="roll" name="roll" required pattern="[A-Z]{2}[0-9]{4}" placeholder="CS1234">
+
+    <label for="email">Email *</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="phone">Phone (10 digits)</label>
+    <input type="tel" id="phone" name="phone" pattern="[0-9]{10}">
+
+    <label for="age">Age * (17 to 30)</label>
+    <input type="number" id="age" name="age" required min="17" max="30">
+
+    <label for="dob">Date of birth *</label>
+    <input type="date" id="dob" name="dob" required>
+
+    <label for="pwd">Password * (min 8 characters)</label>
+    <input type="password" id="pwd" name="password" required minlength="8">
+
+    <label for="website">Personal website</label>
+    <input type="url" id="website" name="website">
+
+    <label for="year">Year</label>
+    <select id="year" name="year" required>
+      <option value="">-- Select --</option>
+      <option>1st</option><option>2nd</option><option>3rd</option><option>4th</option>
+    </select>
+
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>
