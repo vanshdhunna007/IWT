@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Portal</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f8fafc; }
+    .navbar { background: #1e3a8a; display: flex; flex-wrap: wrap; align-items: center; padding: 0 16px; }
+    .navbar .brand { color: #fff; font-weight: bold; padding: 14px 0; margin-right: auto; }
+    .navbar a { color: #fff; text-decoration: none; padding: 14px 12px; }
+    .navbar a:hover { background: #2563eb; }
+    section { background: #fff; margin: 16px; padding: 20px; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+    button { background: #2563eb; color: #fff; border: none; padding: 10px 18px; border-radius: 6px; cursor: pointer; }
+    button:hover { background: #1d4ed8; }
+    input { padding: 8px; width: 100%; max-width: 320px; box-sizing: border-box; margin: 6px 0 12px; }
+    .feedback { margin-top: 10px; font-weight: bold; }
+    .ok { color: #16a34a; } .err { color: #dc2626; }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <span class="brand">Student Portal</span>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome, Nimish</h2>
+    <p>Check your courses and send feedback from this portal.</p>
+    <button type="button" onclick="alert('Notice: Exams start next month')">View Notices</button>
+  </section>
+
+  <section id="courses">
+    <h2>My Courses</h2>
+    <ul>
+      <li>Internet and Web Technology (26CSE0106)</li>
+      <li>Programming in C</li>
+    </ul>
+  </section>
+
+  <section id="feedback">
+    <h2>Feedback Form</h2>
+    <form id="fbForm">
+      <label for="fbName">Name</label><br>
+      <input type="text" id="fbName" required>
+      <label for="fbMsg">Message</label><br>
+      <textarea id="fbMsg" rows="4" style="width:100%;max-width:480px;" required></textarea><br>
+      <button type="submit">Submit</button>
+    </form>
+    <p id="msg" class="feedback" aria-live="polite"></p>
+  </section>
+
+  <script>
+    document.getElementById('fbForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const msg = document.getElementById('msg');
+      msg.className = 'feedback ok';
+      msg.textContent = 'Thank you! Your feedback was submitted.';
+      this.reset();
+    });
+  </script>
+</body>
+</html>
